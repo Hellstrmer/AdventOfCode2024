@@ -1,8 +1,8 @@
 
-using AdventOfCode._2016;
+using AdventOfCode._2026;
 using AdventOfCode.Helpers;
 HelperClass helper = new HelperClass();
-Day2 Day = new Day2();
+Day2 Day = new Day2(helper);
 
 Console.WriteLine("Part1: ");
 Day.FirstStar();
