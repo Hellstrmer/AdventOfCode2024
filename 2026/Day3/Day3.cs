@@ -28,7 +28,9 @@ namespace AdventOfCode._2026
         {
             int match = 0;
             for (int i = 1; i < _height - y && i < _width - x; i++)                               
-                if (_grid[y + i, x] == goal && _grid[y, x + i] == goal && _grid[y + i, x + i] == goal)                                     
+                if (_grid[y + i, x] == goal 
+                    && _grid[y, x + i] == goal
+                    && _grid[y + i, x + i] == goal)                                     
                     match++;            
             return match;           
         }
